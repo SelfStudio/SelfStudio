@@ -475,6 +475,142 @@
           "content": "We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date."
         }
       }
+    },
+    {
+      "id": "keysmith",
+      "appstoreId": "6841386928",
+      "name": "KeyboardSmith",
+      "description": "120Hz 3D mechanical typewriter keyboard with steel linkages & plasma arcs.",
+      "details": "KeyboardSmith brings a real-time 120Hz 3D vintage mechanical typewriter to iPhone—built natively in Metal and CoreGraphics. Every keystroke drives an independent steel linkage rod, dual-stage CoreHaptics, synthesized switch acoustics, optional real-time plasma electric arcs, and 6 system-wide keyboard layouts across all iOS apps. One-time purchase, zero subscriptions, 100% offline.",
+      "icon": "/images/keysmith/icon.png",
+      "screenshots": [
+        "/images/keysmith/hero-1.png",
+        "/images/keysmith/hero-2.png",
+        "/images/keysmith/hero-3.png",
+        "/images/keysmith/hero-4.png",
+        "/images/keysmith/hero-5.png",
+        "/images/keysmith/hero-6.png"
+      ],
+      "download": {
+        "appStore": "https://apps.apple.com/app/id6841386928"
+      },
+      "features": [
+        {
+          "title": "1:1 3D Mechanical Linkages",
+          "description": "Every keycap physically actuates its dedicated steel linkage rod, bellcrank, and coiled return spring across 120Hz ProMotion spring physics.",
+          "icon": "⚙️"
+        },
+        {
+          "title": "Four Finishes & Plasma Arc VFX",
+          "description": "Includes Obsidian Titanium, Silver Chrome, Ivory Black Rod, and Ivory Porcelain finishes plus adaptive sculpted chassis and real-time multi-color plasma arcs.",
+          "icon": "⚡"
+        },
+        {
+          "title": "5 Switch Acoustics & CoreHaptics",
+          "description": "Five physically-modeled mechanical switch sound profiles mixed gently with .ambient audio alongside crisp dual-transient CoreHaptics.",
+          "icon": "🔊"
+        },
+        {
+          "title": "3D X-Ray & Mechanical Patina",
+          "description": "Toggle translucent keycaps to inspect internal steel levers in real time, and optionally track keystrokes for authentic vintage patina wear.",
+          "icon": "🛠️"
+        },
+        {
+          "title": "6 System-Wide Input Methods",
+          "description": "Type in any iOS app with English (Glide Typing), Simplified Pinyin (26-Key & Shuangpin), T9 9-Key with 3D ratchet drum, 5-Key Stroke, Japanese, and Korean.",
+          "icon": "⌨️"
+        },
+        {
+          "title": "100% Offline & Zero Tracking",
+          "description": "One-time purchase with no subscriptions, no ads, no accounts, and zero keystroke logging or remote transmission.",
+          "icon": "🔒"
+        }
+      ],
+      "localizations": {
+        "zh-hans": {
+          "description": "120Hz 3D 复古机械打字机键盘 · 独立金属连杆与实时电弧特效。",
+          "details": "键匠 Keysmith 将真实的 120Hz 3D 机械打字机原生装进 iPhone。每次落键牵动独立钢杆、双段弹簧与 CoreHaptics 双段触感，内置 5 款物理声学轴体、全配色电流电弧与 6 套系统级全局输入法（全拼/双拼/九宫格/笔画/EN/日/韩）。一次买断，无订阅，100% 离线。",
+          "features": [
+            { "title": "1:1 3D 机械连杆传动", "description": "每颗键帽实时驱动独立金属连杆、曲柄与弹簧，120Hz ProMotion 呈现丝滑物理回弹。" },
+            { "title": "四款工坊皮肤 × 电弧特效", "description": "自带曜石钛灰、曜石亮银、白瓷黑杆、白瓷银杆与自适应异形机壳，全配色支持实时电流电弧。" },
+            { "title": "5 款机械声学 × 双段触觉", "description": "物理建模合成清脆敲击与松键棘轮声，采用 .ambient 混音不打断音乐与播客。" },
+            { "title": "3D 骨架透视与机械战损", "description": "一键开启半透明键帽直视内部杠杆做功，随敲击呈现硬派金属磨损与包浆。" },
+            { "title": "6 套系统全局输入法", "description": "支持简体全拼/双拼、T9 九宫格（3D 棘轮转鼓）、五键笔画及英/日/韩系统键盘，随处可用。" },
+            { "title": "纯粹离线 · 零数据追踪", "description": "一次买断无订阅陷阱，绝不联网记录或上传任何按键内容。" }
+          ]
+        },
+        "zh-hant": {
+          "description": "120Hz 3D 復古機械打字機鍵盤 · 獨立金屬連桿與即時電弧特效。",
+          "details": "鍵匠 Keysmith 將真實的 120Hz 3D 機械打字機原生裝進 iPhone。每次落鍵牽動獨立鋼桿、雙段彈簧與 CoreHaptics 雙段觸感，內建 5 款物理聲學軸體、全配色電流電弧與 6 套系統級全局輸入法。一次買斷，無訂閱，100% 離線。",
+          "features": [
+            { "title": "1:1 3D 機械連桿傳動", "description": "每顆鍵帽即時驅動獨立金屬連桿、曲柄與彈簧，120Hz ProMotion 呈現流暢物理回彈。" },
+            { "title": "四款工坊皮膚 × 電弧特效", "description": "內建曜石鈦灰、曜石亮銀、白瓷黑桿、白瓷銀桿與自適應異形機殼，全配色支援即時電流電弧。" },
+            { "title": "5 款機械聲學 × 雙段觸覺", "description": "物理建模合成清脆敲擊與鬆鍵棘輪聲，採用 .ambient 混音不中斷音樂與 Podcast。" },
+            { "title": "3D 骨架透視與機械戰損", "description": "一鍵開啟半透明鍵帽直視內部槓桿運作，隨敲擊呈現真實機械磨損質感。" },
+            { "title": "6 套系統全局輸入法", "description": "支援繁簡拼音、九宮格、筆畫及英／日／韓系統鍵盤，全局隨處可用。" },
+            { "title": "純粹離線 · 零資料追蹤", "description": "一次買斷無訂閱，絕不連網記錄或上傳任何按鍵內容。" }
+          ]
+        }
+      },
+      "privacyPolicy": {
+        "lastUpdated": "2026-12-01",
+        "informationWeCollect": {
+          "title": "1. Information We Collect",
+          "content": "KeyboardSmith (\"键匠 Keysmith\", \"the App\") is engineered as a 100% offline mechanical keyboard. We do not collect, log, store, or transmit your keystrokes or typed text.",
+          "items": [
+            "No keystrokes, typed messages, passwords, or clipboard contents are ever collected or uploaded.",
+            "No personal identifiers, device fingerprinting, analytics SDKs, or advertising trackers are included.",
+            "Preferences such as selected keyboard skin, mechanical feel settings, and local keycap wear counts stay strictly inside your device's local App Group container."
+          ]
+        },
+        "howWeUseInformation": {
+          "title": "2. How We Use Information & iOS Full Access",
+          "content": "All text composition, prediction, acoustic synthesis, and 3D rendering happen locally on your iPhone. iOS RequestsOpenAccess (\"Allow Full Access\") is used solely for on-device capabilities:",
+          "items": [
+            "Syncing your chosen Workshop appearance, acoustic profile, and key-travel settings between the host app and system keyboard extensions via local App Group storage.",
+            "Playing synthesized local mechanical switch audio and dual-stage CoreHaptics inside system keyboard extensions.",
+            "Running on-device Apple Speech Dictation only when you explicitly tap the microphone button."
+          ]
+        },
+        "informationSharing": {
+          "title": "3. Information Sharing",
+          "content": "We do not sell, rent, or share any user data with third parties under any circumstances.",
+          "items": [
+            "Zero typed content leaves your device.",
+            "KeyboardSmith operates with zero external servers and zero third-party SDKs."
+          ]
+        },
+        "thirdPartyServices": {
+          "title": "4. Third-Party Services",
+          "content": "KeyboardSmith does not embed any third-party analytics, crash-reporting, or advertising services.",
+          "items": [
+            "No third-party analytics or tracking frameworks.",
+            "Purchases are processed exclusively by Apple through the App Store."
+          ]
+        },
+        "dataSecurity": {
+          "title": "5. Data Security",
+          "content": "All keyboard dictionaries, user learning bigrams, preferences, and wear counters remain isolated inside iOS sandboxed local storage protected by your device passcode and iOS Data Protection."
+        },
+        "yourRights": {
+          "title": "6. Your Rights",
+          "content": "Because we never collect your personal data on external servers, you remain in complete control at all times:",
+          "items": [
+            "You can reset keycap wear counts or settings inside KeyboardSmith Workshop at any time.",
+            "You can revoke Allow Full Access or remove any keyboard extension via iOS Settings at any time."
+          ]
+        },
+        "contactUs": {
+          "title": "7. Contact Us",
+          "content": "If you have questions or support requests regarding KeyboardSmith (Keysmith), please contact us:",
+          "email": "support@selfstudio.fun",
+          "address": "-"
+        },
+        "changesToPrivacyPolicy": {
+          "title": "8. Changes to Privacy Policy",
+          "content": "We may update this Privacy Policy from time to time. Any updates will be published on this page with a revised effective date."
+        }
+      }
     }
   ],
   "contact": {
