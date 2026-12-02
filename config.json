@@ -477,19 +477,17 @@
       }
     },
     {
-      "id": "keysmith",
+      "id": "keyboardsmith",
       "appstoreId": "6841386928",
       "name": "KeyboardSmith",
       "description": "120Hz 3D mechanical typewriter keyboard with steel linkages & plasma arcs.",
       "details": "KeyboardSmith brings a real-time 120Hz 3D vintage mechanical typewriter to iPhone—built natively in Metal and CoreGraphics. Every keystroke drives an independent steel linkage rod, dual-stage CoreHaptics, synthesized switch acoustics, optional real-time plasma electric arcs, and 6 system-wide keyboard layouts across all iOS apps. One-time purchase, zero subscriptions, 100% offline.",
-      "icon": "/images/keysmith/icon.png",
+      "icon": "/images/keyboardsmith/icon.png",
       "screenshots": [
-        "/images/keysmith/hero-1.png",
-        "/images/keysmith/hero-2.png",
-        "/images/keysmith/hero-3.png",
-        "/images/keysmith/hero-4.png",
-        "/images/keysmith/hero-5.png",
-        "/images/keysmith/hero-6.png"
+        "/images/keyboardsmith/hero-1.png",
+        "/images/keyboardsmith/hero-2.png",
+        "/images/keyboardsmith/hero-3.png",
+        "/images/keyboardsmith/hero-4.png"
       ],
       "download": {
         "appStore": "https://apps.apple.com/app/id6841386928"
