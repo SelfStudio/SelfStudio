@@ -617,8 +617,8 @@
           "icon": "🔊"
         },
         {
-          "title": "3D X-Ray & Plasma Arc VFX",
-          "description": "Toggle translucent X-Ray keycaps to inspect internal steel levers in real time, plus optional plasma electric arcs and vintage wear patina.",
+          "title": "Plasma Electric Arc VFX",
+          "description": "High-voltage electric sparks leap dynamically between brass stems and steel linkages on every tap and sustained hold, matched to any finish.",
           "icon": "⚡"
         },
         {
@@ -650,8 +650,8 @@
               "description": "物理建模合成清脆敲击、水滴共鸣与松键棘轮声，采用 .ambient 混音不打断音乐与播客。"
             },
             {
-              "title": "3D 骨架透视与实时电弧",
-              "description": "一键开启半透明键帽直视内部杠杆做功，支持全配色电弧特效与真实敲击包浆。"
+              "title": "实时等离电弧特效",
+              "description": "每一次落键或长按，高压电弧在黄铜芯柱与精钢连杆之间跃动绽放，多套主题随心搭配。"
             },
             {
               "title": "6 套系统全局输入法",
@@ -680,8 +680,8 @@
               "description": "物理建模合成清脆敲擊、水滴共鳴與鬆鍵棘輪聲，採用 .ambient 混音不中斷音樂與 Podcast。"
             },
             {
-              "title": "3D 骨架透視與即時電弧",
-              "description": "一鍵開啟半透明鍵帽直視內部槓桿運作，支援全配色電弧特效與真實敲擊磨損質感。"
+              "title": "即時等離電弧特效",
+              "description": "每一次落鍵或長按，高壓電弧在黃銅芯柱與精鋼連桿之間躍動綻放，多套主題隨心搭配。"
             },
             {
               "title": "6 套系統全域輸入法",
