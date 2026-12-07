@@ -588,8 +588,8 @@
       "id": "keyboardsmith",
       "appstoreId": "6841386928",
       "name": "KeyboardSmith",
-      "description": "120Hz 3D mechanical typewriter & sunlit Celadon Koi Pond keyboard.",
-      "details": "KeyboardSmith brings a real-time 120Hz 3D vintage mechanical typewriter and living Celadon Stream Koi Pond to iPhone—built natively in Metal and CoreGraphics. Every keystroke drives an independent steel linkage rod (or sends water ripples across swimming koi), pairs dual-stage CoreHaptics with 5 switch & water-drop acoustics, and works across 6 system-wide keyboard layouts on iOS. One-time purchase, zero subscriptions, 100% offline.",
+      "description": "120Hz 3D mechanical typewriter & 7 living 3D pond habitat keyboards.",
+      "details": "KeyboardSmith brings a real-time 120Hz 3D vintage mechanical typewriter and 7 living 3D aquatic habitats to iPhone—built natively in Metal and CoreGraphics. Every keystroke drives an independent steel linkage rod or feeds 120 unlockable aquatic species across your 360° Pond Sanctuary and interactive 3D Home Widget, pairs dual-stage CoreHaptics with 6 switch & water acoustics, and works offline across 6 system-wide layouts with an internet slang pack. One-time purchase, zero subscriptions, 100% offline.",
       "icon": "/images/keyboardsmith/icon.png",
       "screenshots": [
         "/images/keyboardsmith/hero-1.png",
@@ -607,89 +607,89 @@
           "icon": "⚙️"
         },
         {
-          "title": "Celadon Koi Pond & Classic Finishes",
-          "description": "Switch effortlessly between Obsidian Titanium, Silver Chrome, Ivory Porcelain, and the living Celadon Stream Koi Pond with real-time water caustics.",
+          "title": "7 Living 3D Pond Habitats",
+          "description": "Switch effortlessly between 4 classic mechanical finishes and 7 interactive 3D water biomes—Lotus Koi Pond, Clear Stream, Coral Reef, Rainforest, Oceanarium, Polar Ice Sea, and Abyss Twilight.",
           "icon": "🐠"
         },
         {
-          "title": "Switch & Water Acoustics + CoreHaptics",
-          "description": "Five physically-modeled switch and zen water-drop acoustic profiles mixed gently with .ambient audio alongside crisp dual-transient CoreHaptics.",
+          "title": "360° Sanctuary, 120 Species & Home Widget",
+          "description": "Every keystroke feeds your pond to unlock 120 aquatic species in an interactive 360° orbit sanctuary and companion 4-season interactive 3D Home Screen Widget.",
+          "icon": "🪷"
+        },
+        {
+          "title": "6 Acoustic Profiles & CoreHaptics",
+          "description": "Six synthesized switch and water-drop soundscapes (Electro, Clicky, Typebar, Thock, Quiet, Water) mixed gently with .ambient audio alongside crisp dual-transient CoreHaptics.",
           "icon": "🔊"
         },
         {
-          "title": "Plasma Electric Arc VFX",
-          "description": "High-voltage electric sparks leap dynamically between brass stems and steel linkages on every tap and sustained hold, matched to any finish.",
-          "icon": "⚡"
-        },
-        {
-          "title": "6 System-Wide Input Methods",
-          "description": "Type in any iOS app with English (Glide Typing), Simplified Pinyin (26-Key & Shuangpin), T9 9-Key with 3D ratchet drum, 5-Key Stroke, Japanese, and Korean.",
+          "title": "6 System Keyboards & Slang Pack",
+          "description": "Type in any iOS app with English (Glide Typing), Simplified Pinyin (26-Key & Shuangpin), T9 9-Key with 3D ratchet drum, 5-Key Stroke, Japanese, and Korean—plus an internet slang lexicon.",
           "icon": "⌨️"
         },
         {
-          "title": "100% Offline & Zero Tracking",
-          "description": "One-time purchase with no subscriptions, no ads, no accounts, and zero keystroke logging or remote transmission.",
-          "icon": "🔒"
+          "title": "Plasma Electric Arcs & Offline Privacy",
+          "description": "Optional live high-voltage electric sparks leap between brass stems and steel linkages on every tap. One-time purchase, zero ads, and zero keystroke tracking.",
+          "icon": "⚡"
         }
       ],
       "localizations": {
         "zh-hans": {
-          "description": "120Hz 3D 复古机械打字机与天青浅溪锦鲤键盘。",
-          "details": "键匠将真实的 120Hz 3D 机械打字机与清透「天青浅溪」游弋锦鲤池塘原生装进 iPhone。每次落键牵动独立钢杆、双段弹簧（或激起实时水波与游鱼跃动），内置机械与水滴声学、CoreHaptics 双段触觉、实时电弧与 6 套系统全局输入法。一次买断，无订阅，100% 离线。",
+          "description": "120Hz 3D 复古机械打字机与七大 3D 活水生态键盘。",
+          "details": "键匠将真实的 120Hz 3D 机械打字机与七大 3D 活水生态池塘原生装进 iPhone。每次落键牵动独立钢杆、双段弹簧，或为 360° 鱼塘圣殿与交互式 3D 桌面小组件投喂养成 120 种水生物种；内置 6 套拟真声学、CoreHaptics 双段触觉、实时电弧与 6 套系统全局输入法及网络热词词库。一次买断，无订阅，100% 离线。",
           "features": [
             {
               "title": "1:1 3D 机械连杆传动",
               "description": "每颗键帽实时驱动独立金属连杆、曲柄与弹簧，120Hz ProMotion 呈现丝滑物理回弹。"
             },
             {
-              "title": "天青锦鲤 × 经典机械工艺",
-              "description": "自带曜石钛灰、白瓷银杆等经典机械材质与全新「天青浅溪 / 墨玉幽潭」游弋锦鲤池塘，系统暗黑模式智能适配。"
+              "title": "七大 3D 活水生态 × 经典机械",
+              "description": "收录曜石钛灰、白瓷银杆等 4 款经典机械工艺，以及锦鲤荷池、江南清溪、珊瑚礁、热带雨林、深海、极地、深渊七大 3D 水景主题。"
             },
             {
-              "title": "机械与水滴声学 × 双段触觉",
-              "description": "物理建模合成清脆敲击、水滴共鸣与松键棘轮声，采用 .ambient 混音不打断音乐与播客。"
+              "title": "360° 鱼塘圣殿 × 桌面 3D 组件",
+              "description": "打字自动投喂解锁 120 种水生生物，支持 360° 多角度俯仰观鱼，并在 iPhone 桌面小组件体验昼夜流转与四季风雨雪互动喂鱼。"
             },
             {
-              "title": "实时等离电弧特效",
-              "description": "每一次落键或长按，高压电弧在黄铜芯柱与精钢连杆之间跃动绽放，多套主题随心搭配。"
+              "title": "6 套拟真声学 × 双段触觉",
+              "description": "物理建模合成电气机械、清脆青轴、复古打字、厚重麻将音、静谧茶轴与清泉水滴 6 套声效，搭配 CoreHaptics 双段触觉不打断音乐。"
             },
             {
-              "title": "6 套系统全局输入法",
-              "description": "支持简体全拼/双拼、T9 九宫格（3D 棘轮转鼓）、五键笔画及英/日/韩系统键盘，随处可用。"
+              "title": "6 套系统输入法 × 热词词库",
+              "description": "支持简体全拼/双拼、T9 九宫格（3D 棘轮转鼓）、五键笔画及英/日/韩系统键盘，内置网络热词词库随处可用。"
             },
             {
-              "title": "纯粹离线 · 零数据追踪",
-              "description": "一次买断无订阅陷阱，绝不联网记录或上传任何按键内容。"
+              "title": "实时电弧特效 · 纯粹离线",
+              "description": "可选黄铜芯柱与精钢连杆间的高压电弧视效；一次买断无订阅陷阱，绝不联网记录或上传任何按键内容。"
             }
           ]
         },
         "zh-hant": {
-          "description": "120Hz 3D 復古機械打字機與天青淺溪錦鯉鍵盤。",
-          "details": "鍵匠將真實的 120Hz 3D 機械打字機與澄澈「天青淺溪」游弋錦鯉池塘原生裝進 iPhone。每次落鍵牽動獨立鋼桿、雙段彈簧（或激起即時水波與游魚躍動），內建機械與水滴聲學、CoreHaptics 雙段觸覺、即時電弧與 6 套系統全域輸入法。一次買斷，無訂閱，100% 離線。",
+          "description": "120Hz 3D 復古機械打字機與七大 3D 活水生態鍵盤。",
+          "details": "鍵匠將真實的 120Hz 3D 機械打字機與七大 3D 活水生態池塘原生裝進 iPhone。每次落鍵牽動獨立鋼桿、雙段彈簧，或為 360° 魚塘聖殿與互動式 3D 桌面小工具投餵養成 120 種水生物種；內建 6 套擬真聲學、CoreHaptics 雙段觸覺、即時電弧與 6 套系統全域輸入法及網路熱詞詞庫。一次買斷，無訂閱，100% 離線。",
           "features": [
             {
               "title": "1:1 3D 機械連桿傳動",
               "description": "每顆鍵帽即時驅動獨立金屬連桿、曲柄與彈簧，120Hz ProMotion 呈現流暢物理回彈。"
             },
             {
-              "title": "天青錦鯉 × 經典機械工藝",
-              "description": "內建曜石鈦灰、白瓷銀桿等經典機械材質與全新「天青淺溪 / 墨玉幽潭」游弋錦鯉池塘，系統深色模式智慧適配。"
+              "title": "七大 3D 活水生態 × 經典機械",
+              "description": "收錄曜石鈦灰、白瓷銀桿等 4 款經典機械工藝，以及錦鯉荷池、江南清溪、珊瑚礁、熱帶雨林、深海、極地、深淵七大 3D 水景主題。"
             },
             {
-              "title": "機械與水滴聲學 × 雙段觸覺",
-              "description": "物理建模合成清脆敲擊、水滴共鳴與鬆鍵棘輪聲，採用 .ambient 混音不中斷音樂與 Podcast。"
+              "title": "360° 魚塘聖殿 × 桌面 3D 小工具",
+              "description": "打字自動投餵解鎖 120 種水生生物，支援 360° 多角度俯仰觀魚，並可在 iPhone 桌面小工具體驗晝夜流轉與四季風雨雪互動餵魚。"
             },
             {
-              "title": "即時等離電弧特效",
-              "description": "每一次落鍵或長按，高壓電弧在黃銅芯柱與精鋼連桿之間躍動綻放，多套主題隨心搭配。"
+              "title": "6 套擬真聲學 × 雙段觸覺",
+              "description": "物理建模合成電氣機械、清脆青軸、復古打字、厚重麻將音、靜謐茶軸與清泉水滴 6 套音效，搭配 CoreHaptics 雙段觸覺不中斷音樂。"
             },
             {
-              "title": "6 套系統全域輸入法",
-              "description": "支援繁簡拼音、九宮格、筆畫及英／日／韓系統鍵盤，全局隨處可用。"
+              "title": "6 套系統輸入法 × 熱詞詞庫",
+              "description": "支援繁簡拼音、九宮格、筆畫及英／日／韓系統鍵盤，內建網路熱詞詞庫全域隨處可用。"
             },
             {
-              "title": "純粹離線 · 零資料追蹤",
-              "description": "一次買斷無訂閱，絕不連網記錄或上傳任何按鍵內容。"
+              "title": "即時電弧特效 · 純粹離線",
+              "description": "可選黃銅芯柱與精鋼連桿間的高壓電弧視效；一次買斷無訂閱，絕不連網記錄或上傳任何按鍵內容。"
             }
           ]
         }
