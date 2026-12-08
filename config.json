@@ -589,7 +589,7 @@
       "appstoreId": "6841386928",
       "name": "KeyboardSmith",
       "description": "120Hz 3D mechanical typewriter & 7 living 3D pond habitat keyboards.",
-      "details": "KeyboardSmith brings a real-time 120Hz 3D vintage mechanical typewriter and 7 living 3D aquatic habitats to iPhone—built natively in Metal and CoreGraphics. Every keystroke drives an independent steel linkage rod or feeds 120 unlockable aquatic species across your 360° Pond Sanctuary and interactive 3D Home Widget, pairs dual-stage CoreHaptics with 6 switch & water acoustics, and works offline across 6 system-wide layouts with an internet slang pack. One-time purchase, zero subscriptions, 100% offline.",
+      "details": "KeyboardSmith brings a real-time 120Hz 3D vintage mechanical typewriter and 7 living 3D aquatic habitats to iPhone—built natively in Metal and CoreGraphics. Every keystroke drives an independent steel linkage rod or feeds 120 unlockable aquatic species inside your 360° Pond Sanctuary with day/night lighting, pairs dual-stage CoreHaptics with 6 switch & water acoustics, and works offline across 9 system-wide layouts with 8 professional lexicon packs (including internet slang). One-time purchase, zero subscriptions, 100% offline.",
       "icon": "/images/keyboardsmith/icon.png",
       "screenshots": [
         "/images/keyboardsmith/hero-1.png",
@@ -608,12 +608,12 @@
         },
         {
           "title": "7 Living 3D Pond Habitats",
-          "description": "Switch effortlessly between 4 classic mechanical finishes and 7 interactive 3D water biomes—Lotus Koi Pond, Clear Stream, Coral Reef, Rainforest, Oceanarium, Polar Ice Sea, and Abyss Twilight.",
+          "description": "Switch effortlessly between 4 classic mechanical finishes and 7 interactive 3D water biomes—Lotus Courtyard, Clear Stream, Coral Reef, Emerald Rainforest, Deep Oceanarium, Polar Ice Sea, and Abyss Crater with day/night cycles.",
           "icon": "🐠"
         },
         {
-          "title": "360° Sanctuary, 120 Species & Home Widget",
-          "description": "Every keystroke feeds your pond to unlock 120 aquatic species in an interactive 360° orbit sanctuary and companion 4-season interactive 3D Home Screen Widget.",
+          "title": "360° Pond Sanctuary & 120 Species",
+          "description": "Every keystroke feeds your pond to unlock and collect 120 aquatic species in an interactive 360° panoramic sanctuary with live day and night illumination.",
           "icon": "🪷"
         },
         {
@@ -622,8 +622,8 @@
           "icon": "🔊"
         },
         {
-          "title": "6 System Keyboards & Slang Pack",
-          "description": "Type in any iOS app with English (Glide Typing), Simplified Pinyin (26-Key & Shuangpin), T9 9-Key with 3D ratchet drum, 5-Key Stroke, Japanese, and Korean—plus an internet slang lexicon.",
+          "title": "9 System Keyboards & 8 Lexicon Packs",
+          "description": "Type in any iOS app with English (Glide Typing), Simplified Pinyin (26-Key, T9 9-Key with 3D ratchet drum, Shuangpin, Wubi 86, 5-Key Stroke), Traditional Pinyin, Japanese, and Korean—plus 8 offline professional lexicon packs including internet slang.",
           "icon": "⌨️"
         },
         {
@@ -635,7 +635,7 @@
       "localizations": {
         "zh-hans": {
           "description": "120Hz 3D 复古机械打字机与七大 3D 活水生态键盘。",
-          "details": "键匠将真实的 120Hz 3D 机械打字机与七大 3D 活水生态池塘原生装进 iPhone。每次落键牵动独立钢杆、双段弹簧，或为 360° 鱼塘圣殿与交互式 3D 桌面小组件投喂养成 120 种水生物种；内置 6 套拟真声学、CoreHaptics 双段触觉、实时电弧与 6 套系统全局输入法及网络热词词库。一次买断，无订阅，100% 离线。",
+          "details": "键匠将真实的 120Hz 3D 机械打字机与七大 3D 活水生态池塘原生装进 iPhone。每次落键牵动独立钢杆、双段弹簧，或为 360° 全景鱼塘圣殿投喂养成 120 种水生生物并体验昼夜光影流转；内置 6 套物理声学、CoreHaptics 双段触觉、蓝白高能电弧与 9 套系统全局输入法及 8 套离线专业词库（含网络热词包）。一次买断，无订阅，100% 离线。",
           "features": [
             {
               "title": "1:1 3D 机械连杆传动",
@@ -643,29 +643,29 @@
             },
             {
               "title": "七大 3D 活水生态 × 经典机械",
-              "description": "收录曜石钛灰、白瓷银杆等 4 款经典机械工艺，以及锦鲤荷池、江南清溪、珊瑚礁、热带雨林、深海、极地、深渊七大 3D 水景主题。"
+              "description": "收录曜石钛灰、白瓷银杆等 4 款经典机械工艺，以及莲叶庭院、清溪流泉、珊瑚礁、翡翠雨林、深海海洋馆、极地冰海、深渊火山口七大 3D 水景，支持昼夜切换。"
             },
             {
-              "title": "360° 鱼塘圣殿 × 桌面 3D 组件",
-              "description": "打字自动投喂解锁 120 种水生生物，支持 360° 多角度俯仰观鱼，并在 iPhone 桌面小组件体验昼夜流转与四季风雨雪互动喂鱼。"
+              "title": "360° 全景圣殿 × 120 物种图鉴",
+              "description": "打字自动投喂解锁 120 种水生生物，支持 360° 无级环绕俯仰观鱼、1→4 生态位进阶与昼夜光影沉浸养成。"
             },
             {
-              "title": "6 套拟真声学 × 双段触觉",
+              "title": "6 套物理声学 × 双段触觉",
               "description": "物理建模合成电气机械、清脆青轴、复古打字、厚重麻将音、静谧茶轴与清泉水滴 6 套声效，搭配 CoreHaptics 双段触觉不打断音乐。"
             },
             {
-              "title": "6 套系统输入法 × 热词词库",
-              "description": "支持简体全拼/双拼、T9 九宫格（3D 棘轮转鼓）、五键笔画及英/日/韩系统键盘，内置网络热词词库随处可用。"
+              "title": "9 套系统输入法 × 8 套离线词库",
+              "description": "支持简体全拼、T9 九宫格（3D 棘轮转鼓）、双拼、五笔、五键笔画、繁体拼音及英/日/韩系统键盘，内置含网络热词在内的 8 套离线专业词库。"
             },
             {
-              "title": "实时电弧特效 · 纯粹离线",
-              "description": "可选黄铜芯柱与精钢连杆间的高压电弧视效；一次买断无订阅陷阱，绝不联网记录或上传任何按键内容。"
+              "title": "高能电弧特效 · 纯粹离线",
+              "description": "可选黄铜芯柱与精钢连杆间的蓝白高能电弧视效；一次买断无订阅陷阱，绝不联网记录或上传任何按键内容。"
             }
           ]
         },
         "zh-hant": {
           "description": "120Hz 3D 復古機械打字機與七大 3D 活水生態鍵盤。",
-          "details": "鍵匠將真實的 120Hz 3D 機械打字機與七大 3D 活水生態池塘原生裝進 iPhone。每次落鍵牽動獨立鋼桿、雙段彈簧，或為 360° 魚塘聖殿與互動式 3D 桌面小工具投餵養成 120 種水生物種；內建 6 套擬真聲學、CoreHaptics 雙段觸覺、即時電弧與 6 套系統全域輸入法及網路熱詞詞庫。一次買斷，無訂閱，100% 離線。",
+          "details": "鍵匠將真實的 120Hz 3D 機械打字機與七大 3D 活水生態池塘原生裝進 iPhone。每次落鍵牽動獨立鋼桿、雙段彈簧，或為 360° 全景魚塘聖殿投餵養成 120 種水生生物並體驗晝夜光影流轉；內建 6 套物理聲學、CoreHaptics 雙段觸覺、藍白高能電弧與 9 套系統全域輸入法及 8 套離線專業詞庫（含網路熱詞包）。一次買斷，無訂閱，100% 離線。",
           "features": [
             {
               "title": "1:1 3D 機械連桿傳動",
@@ -673,23 +673,23 @@
             },
             {
               "title": "七大 3D 活水生態 × 經典機械",
-              "description": "收錄曜石鈦灰、白瓷銀桿等 4 款經典機械工藝，以及錦鯉荷池、江南清溪、珊瑚礁、熱帶雨林、深海、極地、深淵七大 3D 水景主題。"
+              "description": "收錄曜石鈦灰、白瓷銀桿等 4 款經典機械工藝，以及蓮葉庭園、清溪流泉、珊瑚礁、翡翠雨林、深海海洋館、極地冰海、深淵火山口七大 3D 水景，支援晝夜切換。"
             },
             {
-              "title": "360° 魚塘聖殿 × 桌面 3D 小工具",
-              "description": "打字自動投餵解鎖 120 種水生生物，支援 360° 多角度俯仰觀魚，並可在 iPhone 桌面小工具體驗晝夜流轉與四季風雨雪互動餵魚。"
+              "title": "360° 全景聖殿 × 120 物種圖鑑",
+              "description": "打字自動投餵解鎖 120 種水生生物，支援 360° 無段環繞俯仰觀魚、1→4 生態位進階與晝夜光影沉浸養成。"
             },
             {
-              "title": "6 套擬真聲學 × 雙段觸覺",
+              "title": "6 套物理聲學 × 雙段觸覺",
               "description": "物理建模合成電氣機械、清脆青軸、復古打字、厚重麻將音、靜謐茶軸與清泉水滴 6 套音效，搭配 CoreHaptics 雙段觸覺不中斷音樂。"
             },
             {
-              "title": "6 套系統輸入法 × 熱詞詞庫",
-              "description": "支援繁簡拼音、九宮格、筆畫及英／日／韓系統鍵盤，內建網路熱詞詞庫全域隨處可用。"
+              "title": "9 套系統輸入法 × 8 套離線詞庫",
+              "description": "支援繁體拼音、簡體全拼、九宮格、雙拼、五筆、五鍵筆畫及英／日／韓系統鍵盤，內建含網路熱詞在內的 8 套離線專業詞庫。"
             },
             {
-              "title": "即時電弧特效 · 純粹離線",
-              "description": "可選黃銅芯柱與精鋼連桿間的高壓電弧視效；一次買斷無訂閱，絕不連網記錄或上傳任何按鍵內容。"
+              "title": "高能電弧特效 · 純粹離線",
+              "description": "可選黃銅芯柱與精鋼連桿間的藍白高能電弧視效；一次買斷無訂閱，絕不連網記錄或上傳任何按鍵內容。"
             }
           ]
         }
