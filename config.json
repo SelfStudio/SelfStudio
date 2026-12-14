@@ -588,8 +588,8 @@
       "id": "keyboardsmith",
       "appstoreId": "6841386928",
       "name": "KeyboardSmith",
-      "description": "120Hz 3D mechanical typewriter & 7 living 3D pond habitat keyboards.",
-      "details": "KeyboardSmith brings a real-time 120Hz 3D vintage mechanical typewriter and 7 living 3D aquatic habitats to iPhone—built natively in Metal and CoreGraphics. Every keystroke drives an independent steel linkage rod or feeds 120 unlockable aquatic species inside your 360° Pond Sanctuary with day/night lighting, pairs dual-stage CoreHaptics with 6 switch & water acoustics, and works offline across 9 system-wide layouts with 8 professional lexicon packs (including internet slang). One-time purchase, zero subscriptions, 100% offline.",
+      "description": "120Hz 3D mechanical typewriter & 7 multi-depth living pond keyboards for iPhone.",
+      "details": "KeyboardSmith brings a real-time 120Hz physical mechanical-linkage typewriter and 7 full-bleed multi-depth living 3D pond habitats to iPhone—built natively in Metal and CoreGraphics. Every keystroke actuates an independent steel linkage rod, sparks 3D high-voltage plasma arcs, or sends 60fps shallow-water ripples across solid inlaid crystal glyphs. Includes a 120Hz continuous-spring pro toolbar with combinable Shift/Ctrl/Alt/Cmd modifiers and 2D Spacebar trackpad, independent Light & Dark skin pairing, 13 high-fidelity acoustics across 3 series with dual-stage CoreHaptics, and 9 global keyboards (10 layouts) with 13 offline professional lexicon packs. $6.99 one-time purchase, zero subscriptions, zero IAP, 100% offline.",
       "icon": "/images/keyboardsmith/icon.png",
       "screenshots": [
         "/images/keyboardsmith/hero-1.png",
@@ -602,144 +602,145 @@
       },
       "features": [
         {
-          "title": "1:1 3D Mechanical Linkages",
-          "description": "Every keycap physically actuates its dedicated steel linkage rod, bellcrank, and coiled return spring across 120Hz ProMotion spring physics.",
+          "title": "1:1 120Hz Steel Linkages & Spark VFX",
+          "description": "Every keycap actuates its dedicated steel linkage rod, bellcrank, and return spring across 4 classic 3.0x Retina finishes with optional 3D high-voltage wire spark splatter and blue-white plasma arcs.",
           "icon": "⚙️"
         },
         {
-          "title": "7 Living 3D Pond Habitats",
-          "description": "Switch effortlessly between 4 classic mechanical finishes and 7 interactive 3D water biomes—Lotus Courtyard, Clear Stream, Coral Reef, Emerald Rainforest, Deep Oceanarium, Polar Ice Sea, and Abyss Crater with day/night cycles.",
+          "title": "120Hz Pro Toolbar & 2D Trackpad",
+          "description": "Smooth 120Hz continuous-spring toolbar with 24 customizable actions—combinable Shift, Ctrl, Alt, and Cmd modifiers, Esc, Tab, auto-repeating arrows, and a 2D Spacebar trackpad that melts pond keycaps into clear water.",
+          "icon": "⌘"
+        },
+        {
+          "title": "7 Multi-Depth Living 3D Ponds",
+          "description": "Lotus Courtyard Koi Pond, Clear Stream, Coral Reef, Emerald Rainforest, Deep Oceanarium, Polar Ice Sea, and Endless Abyss with solid inlaid crystal glyphs, 4-layer hero boulders, 60fps Courant PDE ripples, and Light/Dark skin pairing.",
           "icon": "🐠"
         },
         {
-          "title": "360° Pond Sanctuary & 120 Species",
-          "description": "Every keystroke feeds your pond to unlock and collect 120 aquatic species in an interactive 360° panoramic sanctuary with live day and night illumination.",
-          "icon": "🪷"
-        },
-        {
-          "title": "6 Acoustic Profiles & CoreHaptics",
-          "description": "Six synthesized switch and water-drop soundscapes (Electro, Clicky, Typebar, Thock, Quiet, Water) mixed gently with .ambient audio alongside crisp dual-transient CoreHaptics.",
+          "title": "13 Acoustics Across 3 Series",
+          "description": "4 Classic Typewriters (Electro, Underwood, Olivetti, Olympia), 5 Custom Mechanical Switches (Clicky, Brown, Red, Creamy Mahjong Thock, Quiet Capacitive), and 4 Oriental Wind Chimes & Zen Nature soundscapes with dual-stage CoreHaptics.",
           "icon": "🔊"
         },
         {
-          "title": "9 System Keyboards & 8 Lexicon Packs",
-          "description": "Type in any iOS app with English (Glide Typing), Simplified Pinyin (26-Key, T9 9-Key with 3D ratchet drum, Shuangpin, Wubi 86, 5-Key Stroke), Traditional Pinyin, Japanese, and Korean—plus 8 offline professional lexicon packs including internet slang.",
+          "title": "9 Global Keyboards & 13 Lexicon Packs",
+          "description": "Type in any iOS app with English Glide, Simplified Pinyin 26-Key, T9 9-Key (3D ratchet drum), Shuangpin, Wubi 86, 5-Key Stroke, Traditional Pinyin, Japanese, Korean, and European layouts—plus 13 offline professional lexicon packs (including built-in Programmer Code & CLI).",
           "icon": "⌨️"
         },
         {
-          "title": "Plasma Electric Arcs & Offline Privacy",
-          "description": "Optional live high-voltage electric sparks leap between brass stems and steel linkages on every tap. One-time purchase, zero ads, and zero keystroke tracking.",
-          "icon": "⚡"
+          "title": "$6.99 One-Time · 100% Offline Privacy",
+          "description": "$6.99 one-time purchase with zero subscriptions, zero in-app purchases, zero ads, and zero cloud logging—every keystroke stays strictly on your iPhone.",
+          "icon": "🔒"
         }
       ],
       "localizations": {
         "zh-hans": {
-          "description": "120Hz 3D 复古机械打字机与七大 3D 活水生态键盘。",
-          "details": "键匠将真实的 120Hz 3D 机械打字机与七大 3D 活水生态池塘原生装进 iPhone。每次落键牵动独立钢杆、双段弹簧，或为 360° 全景鱼塘圣殿投喂养成 120 种水生生物并体验昼夜光影流转；内置 6 套物理声学、CoreHaptics 双段触觉、蓝白高能电弧与 9 套系统全局输入法及 8 套离线专业词库（含网络热词包）。一次买断，无订阅，100% 离线。",
+          "description": "120Hz 3D 物理机械连杆打字机与七大满幅活水生态键盘。",
+          "details": "键匠将真实的 120Hz 物理机械连杆打字机与七大满幅多层景深活水生态池原生装进 iPhone。每次落键驱动独立精钢连杆、迸发 3D 高压电火花，或在实心嵌釉水晶印字间激起 60fps 真实浅水波动涟漪；配备 120Hz 连续弹簧专业快捷工具栏（含 Shift / Ctrl / Alt / Cmd 组合键与长按空格 2D 融水触控板）、浅色/深色外观独立皮肤配对、三大系列 13 款高保真声学与双段 CoreHaptics，以及 9 大全局键盘扩展（10 种布局）和 13 套离线专业词库。$6.99 一次买断，无订阅无内购，100% 本地离线。",
           "features": [
             {
-              "title": "1:1 3D 机械连杆传动",
-              "description": "每颗键帽实时驱动独立金属连杆、曲柄与弹簧，120Hz ProMotion 呈现丝滑物理回弹。"
+              "title": "1:1 机械连杆 × 3D 高压电火花",
+              "description": "4 款 3.0x 视网膜经典机械皮肤，每颗键帽独立驱动精钢连杆与复位弹簧，支持全按键 3D 高压飞溅电火花与蓝白等离子电弧。"
             },
             {
-              "title": "七大 3D 活水生态 × 经典机械",
-              "description": "收录曜石钛灰、白瓷银杆等 4 款经典机械工艺，以及莲叶庭院、清溪流泉、珊瑚礁、翡翠雨林、深海海洋馆、极地冰海、深渊火山口七大 3D 水景，支持昼夜切换。"
+              "title": "120Hz 弹簧工具栏 × 2D 触控板",
+              "description": "内置 24 项快捷动作与多套预设，支持锁定/组合的 Shift、Ctrl、Alt、Cmd 修饰键、Esc、Tab 与连发方向键；长按空格开启 2D 触控板，鱼塘下键帽无缝融水显露清澈池景。"
             },
             {
-              "title": "360° 全景圣殿 × 120 物种图鉴",
-              "description": "打字自动投喂解锁 120 种水生生物，支持 360° 无级环绕俯仰观鱼、1→4 生态位进阶与昼夜光影沉浸养成。"
+              "title": "七大活水生态 × 浅深色独立配对",
+              "description": "莲叶庭院锦鲤池、清溪流泉、珊瑚礁、翡翠雨林、深海海洋馆、极地冰海与无尽深渊，具备实心嵌釉水晶印字、奇石四层视差、60fps 浅水波动涟漪及日夜独立皮肤自动切换。"
             },
             {
-              "title": "6 套物理声学 × 双段触觉",
-              "description": "物理建模合成电气机械、清脆青轴、复古打字、厚重麻将音、静谧茶轴与清泉水滴 6 套声效，搭配 CoreHaptics 双段触觉不打断音乐。"
+              "title": "三大系列 13 款声学 × 双段触觉",
+              "description": "涵盖 4 款经典打字机、5 款客制化轴体（含奶润麻将音/静谧电容轴）与 4 款东方风铃及自然意境（江户玻璃风铃/青铜风铃/清泉水滴/竹林鹿威），.ambient 混音绝不打断音乐。"
             },
             {
-              "title": "9 套系统输入法 × 8 套离线词库",
-              "description": "支持简体全拼、T9 九宫格（3D 棘轮转鼓）、双拼、五笔、五键笔画、繁体拼音及英/日/韩系统键盘，内置含网络热词在内的 8 套离线专业词库。"
+              "title": "9 大全局键盘 × 13 套离线词库",
+              "description": "支持简繁全拼滑行、T9 九宫格（3D 棘轮转鼓）、双拼、五笔 86、五键笔画及英/日/韩/欧多语种布局，内置默认开启的程序员代码与 CLI、科技、开发、金融、热词、港台繁体、日语敬语、韩语与欧洲会话等 13 套离线词库。"
             },
             {
-              "title": "高能电弧特效 · 纯粹离线",
-              "description": "可选黄铜芯柱与精钢连杆间的蓝白高能电弧视效；一次买断无订阅陷阱，绝不联网记录或上传任何按键内容。"
+              "title": "$6.99 一次买断 · 100% 离线隐私",
+              "description": "$6.99 一次买断，无订阅、无内购、无广告，所有输入预测、物理渲染与声学合成 100% 本地完成，零云端记录。"
             }
           ]
         },
         "zh-hant": {
-          "description": "120Hz 3D 復古機械打字機與七大 3D 活水生態鍵盤。",
-          "details": "鍵匠將真實的 120Hz 3D 機械打字機與七大 3D 活水生態池塘原生裝進 iPhone。每次落鍵牽動獨立鋼桿、雙段彈簧，或為 360° 全景魚塘聖殿投餵養成 120 種水生生物並體驗晝夜光影流轉；內建 6 套物理聲學、CoreHaptics 雙段觸覺、藍白高能電弧與 9 套系統全域輸入法及 8 套離線專業詞庫（含網路熱詞包）。一次買斷，無訂閱，100% 離線。",
+          "description": "120Hz 3D 物理機械連桿打字機與七大滿幅活水生態鍵盤。",
+          "details": "鍵匠將真實的 120Hz 物理機械連桿打字機與七大滿幅多層景深活水生態池原生裝進 iPhone。每次落鍵驅動獨立精鋼連桿、迸發 3D 高壓電火花，或在實心嵌釉水晶印字間激起 60fps 真實淺水波動漣漪；配備 120Hz 連續彈簧專業快捷工具列（含 Shift / Ctrl / Alt / Cmd 組合鍵與長按空白鍵 2D 融水觸控板）、淺色／深色外觀獨立皮膚配對、三大系列 13 款高傳真聲學與雙段 CoreHaptics，以及 9 大全域鍵盤擴充（10 種佈局）和 13 套離線專業詞庫。$6.99 一次買斷，無訂閱無內購，100% 本機離線。",
           "features": [
             {
-              "title": "1:1 3D 機械連桿傳動",
-              "description": "每顆鍵帽即時驅動獨立金屬連桿、曲柄與彈簧，120Hz ProMotion 呈現流暢物理回彈。"
+              "title": "1:1 機械連桿 × 3D 高壓電火花",
+              "description": "4 款 3.0x 視網膜經典機械皮膚，每顆鍵帽獨立驅動精鋼連桿與復位彈簧，支援全按鍵 3D 高壓飛濺電火花與藍白電漿電弧。"
             },
             {
-              "title": "七大 3D 活水生態 × 經典機械",
-              "description": "收錄曜石鈦灰、白瓷銀桿等 4 款經典機械工藝，以及蓮葉庭園、清溪流泉、珊瑚礁、翡翠雨林、深海海洋館、極地冰海、深淵火山口七大 3D 水景，支援晝夜切換。"
+              "title": "120Hz 彈簧工具列 × 2D 觸控板",
+              "description": "內建 24 項快捷動作與多套預設，支援鎖定／組合的 Shift、Ctrl、Alt、Cmd 修飾鍵、Esc、Tab 與連發方向鍵；長按空白鍵開啟 2D 觸控板，魚塘下鍵帽無縫融水顯露清澈池景。"
             },
             {
-              "title": "360° 全景聖殿 × 120 物種圖鑑",
-              "description": "打字自動投餵解鎖 120 種水生生物，支援 360° 無段環繞俯仰觀魚、1→4 生態位進階與晝夜光影沉浸養成。"
+              "title": "七大活水生態 × 淺深色獨立配對",
+              "description": "蓮葉庭園錦鯉池、清溪流泉、珊瑚礁、翡翠雨林、深海海洋館、極地冰海與無盡深淵，具備實心嵌釉水晶印字、奇石四層視差、60fps 淺水波動漣漪及日夜獨立皮膚自動切換。"
             },
             {
-              "title": "6 套物理聲學 × 雙段觸覺",
-              "description": "物理建模合成電氣機械、清脆青軸、復古打字、厚重麻將音、靜謐茶軸與清泉水滴 6 套音效，搭配 CoreHaptics 雙段觸覺不中斷音樂。"
+              "title": "三大系列 13 款聲學 × 雙段觸覺",
+              "description": "涵蓋 4 款經典打字機、5 款客製化軸體（含奶潤麻將音／靜謐電容軸）與 4 款東方風鈴及自然意境（江戶玻璃風鈴／青銅風鈴／清泉水滴／竹林鹿威），.ambient 混音絕不中斷音樂。"
             },
             {
-              "title": "9 套系統輸入法 × 8 套離線詞庫",
-              "description": "支援繁體拼音、簡體全拼、九宮格、雙拼、五筆、五鍵筆畫及英／日／韓系統鍵盤，內建含網路熱詞在內的 8 套離線專業詞庫。"
+              "title": "9 大全域鍵盤 × 13 套離線詞庫",
+              "description": "支援繁簡全拼滑行、T9 九宮格（3D 棘輪轉鼓）、雙拼、五筆 86、五鍵筆畫及英／日／韓／歐多語種佈局，內建預設開啟的程式員代碼與 CLI、科技、開發、金融、熱詞、港台繁體、日語敬語、韓語與歐洲會話等 13 套離線詞庫。"
             },
             {
-              "title": "高能電弧特效 · 純粹離線",
-              "description": "可選黃銅芯柱與精鋼連桿間的藍白高能電弧視效；一次買斷無訂閱，絕不連網記錄或上傳任何按鍵內容。"
+              "title": "$6.99 一次買斷 · 100% 離線隱私",
+              "description": "$6.99 一次買斷，無訂閱、無內購、無廣告，所有輸入預測、物理渲染與聲學合成 100% 本機完成，零雲端紀錄。"
             }
           ]
         }
       },
       "privacyPolicy": {
-        "lastUpdated": "2026-12-01",
+        "lastUpdated": "2026-12-14",
         "informationWeCollect": {
           "title": "1. Information We Collect",
-          "content": "KeyboardSmith (\"键匠\", \"the App\") is engineered as a 100% offline mechanical keyboard. We do not collect, log, store, or transmit your keystrokes or typed text.",
+          "content": "KeyboardSmith (\"键匠\", \"the App\") is engineered as a 100% offline mechanical keyboard. We do not collect, log, store, or transmit your keystrokes or typed text to any external server.",
           "items": [
-            "No keystrokes, typed messages, passwords, or clipboard contents are ever collected or uploaded.",
-            "No personal identifiers, device fingerprinting, analytics SDKs, or advertising trackers are included.",
-            "Preferences such as selected keyboard skin, mechanical feel settings, and local keycap wear counts stay strictly inside your device's local App Group container."
+            "No keystrokes, typed messages, passwords, or clipboard contents are ever collected, logged, or uploaded.",
+            "No personal identifiers, device fingerprinting, analytics SDKs, crash-reporting trackers, or advertising frameworks are included.",
+            "Preferences such as selected Light/Dark paired skins, quick toolbar layout, acoustic profile, mechanical feel settings, and local keycap wear counts stay strictly inside your device's local App Group container."
           ]
         },
         "howWeUseInformation": {
           "title": "2. How We Use Information & iOS Full Access",
-          "content": "All text composition, prediction, acoustic synthesis, and 3D rendering happen locally on your iPhone. iOS RequestsOpenAccess (\"Allow Full Access\") is used solely for on-device capabilities:",
+          "content": "All text composition, prediction across 13 offline lexicon packs, acoustic synthesis, and 120Hz Metal 3D rendering happen locally on your iPhone. iOS RequestsOpenAccess (\"Allow Full Access\") is used solely for on-device capabilities:",
           "items": [
-            "Syncing your chosen Workshop appearance, acoustic profile, and key-travel settings between the host app and system keyboard extensions via local App Group storage.",
-            "Playing synthesized local mechanical switch audio and dual-stage CoreHaptics inside system keyboard extensions.",
-            "Running on-device Apple Speech Dictation only when you explicitly tap the microphone button."
+            "Syncing your chosen Workshop appearance, Light/Dark skin pair, quick toolbar preset, acoustic profile, and key-travel settings between the host app and system keyboard extensions via local App Group storage.",
+            "Playing synthesized local typewriter, mechanical switch, and wind-chime audio alongside dual-stage CoreHaptics inside system keyboard extensions.",
+            "Executing explicit user-triggered local Paste actions from UIPasteboard when you tap Paste on the quick toolbar or double-tap the preview card—clipboard data is inserted directly into the active text field and never stored or transmitted.",
+            "Running Apple Speech Dictation only when you explicitly tap the microphone button and grant iOS microphone/speech permissions."
           ]
         },
         "informationSharing": {
           "title": "3. Information Sharing",
           "content": "We do not sell, rent, or share any user data with third parties under any circumstances.",
           "items": [
-            "Zero typed content leaves your device.",
-            "KeyboardSmith operates with zero external servers and zero third-party SDKs."
+            "Zero typed content or clipboard text ever leaves your device through KeyboardSmith.",
+            "KeyboardSmith operates with zero developer servers and zero third-party SDKs."
           ]
         },
         "thirdPartyServices": {
           "title": "4. Third-Party Services",
-          "content": "KeyboardSmith does not embed any third-party analytics, crash-reporting, or advertising services.",
+          "content": "KeyboardSmith does not embed any third-party analytics, telemetry, or advertising services.",
           "items": [
             "No third-party analytics or tracking frameworks.",
-            "Purchases are processed exclusively by Apple through the App Store."
+            "The one-time App Store purchase is processed exclusively by Apple."
           ]
         },
         "dataSecurity": {
           "title": "5. Data Security",
-          "content": "All keyboard dictionaries, user learning bigrams, preferences, and wear counters remain isolated inside iOS sandboxed local storage protected by your device passcode and iOS Data Protection."
+          "content": "All offline lexicon packs, user learning bigrams, preferences, and wear counters remain isolated inside iOS sandboxed local storage protected by your device passcode and iOS Data Protection."
         },
         "yourRights": {
           "title": "6. Your Rights",
           "content": "Because we never collect your personal data on external servers, you remain in complete control at all times:",
           "items": [
-            "You can reset keycap wear counts or settings inside KeyboardSmith Workshop at any time.",
-            "You can revoke Allow Full Access or remove any keyboard extension via iOS Settings at any time."
+            "You can reset keycap wear counts, pond feeding state, or preferences inside KeyboardSmith Workshop at any time.",
+            "You can revoke Allow Full Access, paste permissions, microphone permissions, or remove any keyboard extension via iOS Settings at any time."
           ]
         },
         "contactUs": {
